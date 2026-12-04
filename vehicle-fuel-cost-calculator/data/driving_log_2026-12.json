@@ -1,0 +1,8 @@
+{
+  "sheet": "2026.12",
+  "entries": [
+    {"day": 1, "end_km": 27261, "distance_km": 11, "driver": "AB", "note": ""},
+    {"day": 3, "end_km": 27264, "distance_km": 3, "driver": "AB", "note": ""},
+    {"day": 4, "end_km": 27379, "distance_km": 115, "driver": "A", "note": "川崎市幸区"}
+  ]
+}
