@@ -5,6 +5,7 @@
     {"day": 3, "end_km": 27264, "distance_km": 3, "driver": "AB", "note": ""},
     {"day": 4, "end_km": 27379, "distance_km": 115, "driver": "A", "note": "川崎市幸区"},
     {"day": 5, "end_km": 27383, "distance_km": 4, "driver": "AB", "note": ""},
-    {"day": 6, "end_km": 27389, "distance_km": 6, "driver": "AB", "note": ""}
+    {"day": 6, "end_km": 27389, "distance_km": 6, "driver": "AB", "note": ""},
+    {"day": 7, "end_km": 27410, "distance_km": 21, "driver": "A", "note": ""}
   ]
 }
