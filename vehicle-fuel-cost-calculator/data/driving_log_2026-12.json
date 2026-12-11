@@ -7,6 +7,7 @@
     {"day": 5, "end_km": 27383, "distance_km": 4, "driver": "AB", "note": ""},
     {"day": 6, "end_km": 27389, "distance_km": 6, "driver": "AB", "note": ""},
     {"day": 7, "end_km": 27410, "distance_km": 21, "driver": "A", "note": ""},
-    {"day": 8, "end_km": 27413, "distance_km": 3, "driver": "A", "note": ""}
+    {"day": 8, "end_km": 27413, "distance_km": 3, "driver": "A", "note": ""},
+    {"day": 11, "end_km": 27416, "distance_km": 3, "driver": "A", "note": ""}
   ]
 }
