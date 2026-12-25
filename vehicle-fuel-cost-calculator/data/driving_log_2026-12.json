@@ -11,6 +11,7 @@
     {"day": 11, "end_km": 27416, "distance_km": 3, "driver": "A", "note": ""},
     {"day": 13, "end_km": 27425, "distance_km": 9, "driver": "A", "note": ""},
     {"day": 19, "end_km": 27685, "distance_km": 260, "driver": "A", "note": ""},
-    {"day": 20, "end_km": 27700, "distance_km": 15, "driver": "A", "note": ""}
+    {"day": 20, "end_km": 27700, "distance_km": 15, "driver": "A", "note": ""},
+    {"day": 25, "end_km": 27715, "distance_km": 15, "driver": "AB", "note": ""}
   ]
 }
